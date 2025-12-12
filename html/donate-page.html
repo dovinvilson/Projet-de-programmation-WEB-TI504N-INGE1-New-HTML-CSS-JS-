@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="./style.css">
+
+  <style>
+   a,
+   button,
+   input,
+   select,
+   h1,
+   h2,
+   h3,
+   h4,
+   h5,
+   * {
+       box-sizing: border-box;
+       margin: 0;
+       padding: 0;
+       border: none;
+       text-decoration: none;
+       background: none;
+   
+       -webkit-font-smoothing: antialiased;
+   }
+   
+   menu, ol, ul {
+       list-style-type: none;
+       margin: 0;
+       padding: 0;
+   }
+   </style>
+  <title>donate-page</title>
+</head>
+<body>
+
+  <div class="donate-page">
+   
+    <nav class="navbar">
+      <div class="navbar-coloumholder">
+        <img herf="/home.html" class="image" src="../image/logo.png" />
+        <ul class="frame-5">
+          <li class="home-page"><a href="home.html">HOME PAGE</a></li>
+          <li class="about-us"><a href="aboutus.html">ABOUT US</a></li>
+          <li class="achievement"><a href="achievement.html">ACHIEVEMENT</a></li>
+          <li class="donate-for-us"><a href="donate-page.html">DONATE FOR US</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="mainbody">
+      <div class="title-general">
+        <div class="have-you-found-a-cause-that-you-are-passionate-about">
+          Have you found a cause that you are passionate about?
+        </div>
+        <div
+          class="time-for-you-to-become-a-butterfly-follow-the-instructions-on-the-form-below-to-become-one-step-closer-to-offsetting-your-carbon-footprint"
+        >
+          Time for you to become a butterfly. Follow the instructions on the form
+          below to become one step closer to offsetting your carbon footprint.
+        </div>
+      </div>
+      <div class="donate-block">
+        <img class="block-left-pic" src="../image/donate page2.jpg" />
+
+
+        <form action="payment.html" class="personal-information" name="personal-information">
+          <div class="title-information">
+            <div class="want-to-support-a-charity">
+              Want to support a charity?
+            </div>
+            <div class="enter-your-details-below-and-get-ready-to-do-some-good">
+              Enter your details below and get ready to do some good...
+            </div>
+          </div>
+          <div class="name-information">
+            <div class="name">
+              <label class="first-name" for="first-name">First Name</label>
+              <div class="text-bar">
+                <input type="text" class="type-here" placeholder="Type here"  name="first-name" required>
+              </div>
+            </div>
+            <div class="username">
+              <label class="last-name" for="last-name">Last Name</label>
+              <div class="text-bar">
+                <input type="text" class="type-here" placeholder="Type here"   name="last-name" required>
+              </div>
+            </div>
+          </div>
+          <div class="email-information">
+            <label class="e-mail-address" for="E-mail">E-mail address</label>
+            <div class="text-bar">
+              <input type="email" class="type-here" placeholder="E-mail-address"  name="E-mail" required>
+            </div>
+          </div>
+          <div class="charity-information">
+            <label class="charity" for="howmuch">Charity</label>
+            <div class="text-bar">
+              <div class="how-much-you-want-to-donate" >
+                <select name="howmuch" placeholder="How much you want to donate" required>
+                  <option value="" disabled selected>How much you want to donate</option>
+                  <option value="10">10 Euro</option>
+                  <option value="10">20 Euro</option>
+                  <option value="10">50 Euro</option>
+                  <option value="10">100 Euro</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <input type="submit" class="button" value="Next">
+            
+        </form>
+      </div>
+    </main>
+    <svg class="waves" viewBox="0 24 150 28" preserveAspectRatio="none" shap-rendering="auto">
+      <!-- shap holder -->
+      <defs>
+        <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18
+        58 18 88 18 v44h-352z"></path>
+      </defs>
+
+      <g class="parallax">
+        <use xlink:href="#gentle-wave" x="0" y="4" fill="#ABF2CA3a"></use>
+        <use xlink:href="#gentle-wave" x="0" y="4" fill="#ABF2CA60"></use>
+        <use xlink:href="#gentle-wave" x="0" y="4" fill="#ABF2CA89"></use>
+        <use xlink:href="#gentle-wave" x="0" y="4" fill="#ABF2CA"></use>
+      </g>
+    </svg>
+    <footer class="footer">
+      <div class="yuhao-huang">Yuhao Huang</div>
+      <div class="tchoffo-manfouo">Tchoffo Manfouo</div>
+    </footer>
+  </div>
+
+  <script src="../js/js.js"></script>
+
+</body>
+</html>

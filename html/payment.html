@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/var.css">
+  <link rel="stylesheet" href="../css/style.css">
+  
+  <style>
+   a,
+   button,
+   input,
+   select,
+   h1,
+   h2,
+   h3,
+   h4,
+   h5,
+   * {
+       box-sizing: border-box;
+       margin: 0;
+       padding: 0;
+       border: none;
+       text-decoration: none;
+       background: none;
+   
+       -webkit-font-smoothing: antialiased;
+   }
+   
+   menu, ol, ul {
+       list-style-type: none;
+       margin: 0;
+       padding: 0;
+   }
+   </style>
+
+  <title>Payment</title>
+</head>
+<body class="home">
+    <nav class="navbar">
+        <div class="navbar-coloumholder">
+          <img herf="/home.html" class="image" src="../image/logo.png" />
+          <ul class="frame-5">
+            <li class="home-page"><a href="home.html">HOME PAGE</a></li>
+            <li class="about-us"><a href="aboutus.html">ABOUT US</a></li>
+            <li class="achievement"><a href="achievement.html">ACHIEVEMENT</a></li>
+            <li class="donate-for-us"><a href="donate-page.html">DONATE FOR US</a></li>
+          </ul>
+        </div>
+      </nav>
+    <main class="mainbody">
+      <div class="title-general">
+        <div class="you-re-nearly-there">You’re Nearly There!</div>
+        <div
+          class="just-a-few-more-steps-before-you-turn-into-a-beautiful-butterfly"
+        >
+          Just a few more steps before you turn into a beautiful butterfly...
+        </div>
+      </div>
+      <div class="donate-block">
+        <img class="block-left-pic" src="../image/donate page2.jpg" />
+        <form action="#" class="personal-information" name="payment" >
+          <div class="title-information">
+            <div class="payment-details">Payment Details</div>
+            <div class="thank-you-for-your-help">Thank you for your help</div>
+          </div>
+          <div class="card-namber">
+            <label class="first-name">Name on card</label>
+            <div class="text-bar">
+              <div class="div">             
+                 <input type="text" class="type-here" placeholder="Your Name" name="E-mail" required>
+              </div>
+            </div>
+            
+          </div>
+          <div class="card-namber">
+            <label class="first-name">Card Namber</label>
+            <div class="text-bar">
+                <input type="number" class="type-here" placeholder="**** **** **** ****" name="E-mail" required>              
+            </div>
+          </div>
+          <div class="nom-prenom">
+            <div class="nom">
+              <label class="first-name">MM/YY</label>
+              <div class="text-bar">
+                <div class="type-here">
+                    <input type="month" class="type-here" placeholder="**** **** **** ****" pattern="\d{16}" name="E-mail" required>          
+                </div>
+              </div>
+            </div>
+            <div class="prenom">
+              <div class="first-name">CVV</div>
+              <div class="text-bar">
+                <div class="type-here">
+                    <input type="number" class="type-here" placeholder="000" max="999" name="E-mail" required>          
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="buttonblock">
+            <input type="submit" class="button" value="donate" name="submit" onclick="Swal.fire('Think you for your donation!')" >
+           <a href="donate-page.html"> <div class="go-back">Go back</div></a>
+          </div>
+        </form>
+      </div>
+    </main>
+    <svg class="waves" viewBox="0 24 150 28" preserveAspectRatio="none" shap-rendering="auto">
+      <!-- shap holder -->
+      <defs>
+        <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18
+        58 18 88 18 v44h-352z"></path>
+      </defs>
+
+      <g class="parallax">
+        <use xlink:href="#gentle-wave" x="0" y="4" fill="#ABF2CA3a"></use>
+        <use xlink:href="#gentle-wave" x="0" y="4" fill="#ABF2CA60"></use>
+        <use xlink:href="#gentle-wave" x="0" y="4" fill="#ABF2CA89"></use>
+        <use xlink:href="#gentle-wave" x="0" y="4" fill="#ABF2CA"></use>
+      </g>
+    </svg>
+    <footer class="footer">
+      <div class="yuhao-huang">Yuhao Huang</div>
+      <div class="tchoffo-manfouo">Tchoffo Manfouo</div>
+    </footer>
+  
+    
+
+</body>
+</html>

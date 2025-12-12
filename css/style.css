@@ -1,0 +1,1431 @@
+  /* this is the style general for all pages */
+a{
+  color: rgb(255, 255, 255);
+}
+
+.home {
+  background: var(--schemes-on-primary, #ffffff);
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+
+}
+.navbar {
+  background: var(--schemes-primary, #246a4b);
+  padding: 24px 0px 24px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.navbar-coloumholder {
+  padding: 0px 52px 0px 52px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  max-width: 1128px;
+  position: relative;
+}
+
+
+  /*waves*/
+.waves{
+  background-color: #F5FBF4;
+  width: 100%;
+  height: auto;
+  margin-bottom: -30px;
+  min-height: 100px;
+  max-height: 150px;
+  z-index: -1;
+}
+
+
+  .parallax>use {
+    animation: move-forever 25s cubic-bezier(0.55, 0.5, 0.45, 5) infinite;
+  }
+
+  .parallax>use:nth-child(1) {
+    animation-delay: -2s;
+    animation-duration: 15s;
+  }
+
+  .parallax>use:nth-child(2) {
+    animation-delay: -1s;
+    animation-duration: 20s;
+  }
+
+  .parallax>use:nth-child(3) {
+    animation-delay: -3s;
+    animation-duration: 25s;
+  }
+
+  .parallax>use:nth-child(4) {
+    animation-delay: -4s;
+    animation-duration: 30s;
+  }
+
+  /*animation*/
+  @keyframes move-forever {
+    0% {
+      transform: translate3d( -85px, 0px, 0px );
+    }
+    100% {
+      transform : translate3d( 85px, 0, 0);
+    }
+  }
+
+  /*make animation responsive*/
+  /*when the screen smaller than 798px*/
+  @media (max-width : 768px){
+    .waves {
+      height: 40px;
+      min-height: 40px;
+    }
+  }
+
+  /*end of waves*/
+
+.footer {
+    background: var(--schemes-primary-container, #abf2ca);
+    padding: 40px 266px 40px 266px;
+    display: flex;
+    flex-direction: row;
+    gap: 128px;
+    align-items: center;
+    justify-content: center;
+    align-self: stretch;
+    flex-shrink: 0;
+    height: 113px;
+    position: relative;
+  }
+  .yuhao-huang {
+    color: var(--schemes-on-primary-container, #002113);
+    text-align: center;
+    font-family: "Montserrat-Regular", sans-serif;
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: -0.015em;
+    font-weight: 400;
+    position: relative;
+  }
+  .tchoffo-manfouo {
+    color: var(--schemes-on-primary-container, #002113);
+    text-align: center;
+    font-family: "Montserrat-Regular", sans-serif;
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: -0.015em;
+    font-weight: 400;
+    position: relative;
+  }
+
+  /* this is the style general for all pages */
+
+
+.image {
+  flex-shrink: 0;
+  height: 60px;
+  position: relative;
+  object-fit: cover;
+}
+.frame-5 {
+  display: flex;
+  flex-direction: row;
+  gap: 36px;
+  align-items: center;
+  justify-content: flex-end;
+  flex-shrink: 0;
+  position: relative;
+}
+.home-page {
+  color: var(--schemes-on-primary, #ffffff);
+  text-align: left;
+  font-family: "MicrosoftSansSerif-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: relative;
+}
+.about-us {
+  color: var(--schemes-on-primary, #ffffff);
+  text-align: left;
+  font-family: "MicrosoftSansSerif-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: relative;
+}
+.achievement {
+  color: var(--schemes-on-primary, #ffffff);
+  text-align: left;
+  font-family: "MicrosoftSansSerif-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: relative;
+}
+.donate-for-us {
+  color: var(--schemes-on-primary, #ffffff);
+  text-align: left;
+  font-family: "MicrosoftSansSerif-Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  position: relative;
+}
+.videoholder-home {
+  height: 960px;
+  display: flex;
+  flex-direction: column;
+  gap: 128px;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  z-index: -1;
+}
+.video {
+  width: 100%;
+  
+  padding: 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.mainbody {
+  background: var(--schemes-background, #f5fbf4);
+  padding: 64px 138px 64px 138px;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.title-general {
+  padding: var(--var-sds-size-space-1600, 64px) 0px
+    var(--var-sds-size-space-1600, 64px) 0px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--var-sds-size-space-300, 12px);
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  flex-shrink: 0;
+  max-width: 1128px;
+  position: relative;
+}
+.offset-your-carbon-footprint-today-and-you-to-can-be-apart-of-the-butterfly-effect {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-display-large-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-display-large-font-size, 57px);
+  line-height: var(--material-theme-display-large-line-height, 64px);
+  letter-spacing: var(--material-theme-display-large-letter-spacing, -0.25px);
+  font-weight: var(--material-theme-display-large-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.the-butterfly-effect-is-a-carbon-offset-site-that-let-s-you-choose-to-donate-to-a-cause-that-you-are-passionate-about-learn-about-charities-to-understand-the-work-that-they-are-doing-and-offset-your-carbon-footprint-in-a-way-that-matters-to-you {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-headline-small-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-headline-small-font-size, 24px);
+  line-height: var(--material-theme-headline-small-line-height, 32px);
+  font-weight: var(--material-theme-headline-small-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.intro-vid {
+  background: var(--schemes-secondary-container, #d0e8d7);
+  padding: 64px var(--var-sds-size-space-2400, 96px) 64px
+    var(--var-sds-size-space-2400, 96px);
+  display: flex;
+  flex-direction: row;
+  gap: 52px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-content: center;
+  width: 100%;
+  flex-shrink: 0;
+  max-width: 1320px;
+  position: relative;
+  overflow: hidden;
+}
+.title-intro-video-1 {
+  display: flex;
+  flex-direction: column;
+  gap: 52px;
+  align-items: flex-start;
+  justify-content: center;
+  flex: 1;
+  min-width: 385px;
+  position: relative;
+}
+.why-do-we-need-to-offset-our-carbon-footprint {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: var(
+    --material-theme-display-small-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-display-small-font-size, 36px);
+  line-height: var(--material-theme-display-small-line-height, 44px);
+  font-weight: var(--material-theme-display-small-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.button {
+  flex-shrink: 0;
+  width: auto;
+  height: auto;
+  position: relative;
+}
+.rectangle-2 {
+  background: var(--schemes-secondary, #4d6356);
+  border-radius: 6px;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+}
+.join-today {
+  color: var(--schemes-on-primary, #ffffff);
+  text-align: center;
+  font-family: "Montserrat-Medium", sans-serif;
+  font-size: 17px;
+  letter-spacing: -0.015em;
+  font-weight: 500;
+  position: absolute;
+  right: 25.93%;
+  left: 25.63%;
+  width: 48.44%;
+  bottom: 30.19%;
+  top: 29.42%;
+  height: 40.38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.video-1 {
+  background: var(--schemes-on-primary, #ffffff);
+  flex-shrink: 0;
+  width: 550px;
+  height: 330px;
+  position: relative;
+}
+.title-2-general-page-1 {
+  padding: 64px 0px 64px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--var-sds-size-space-2400, 96px);
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  flex-shrink: 0;
+  max-width: 1128px;
+  position: relative;
+}
+.find-out-a-little-about-the-charities-that-we-support-we-re-sure-there-will-be-one-that-is-right-for-you {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-display-large-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-display-large-font-size, 57px);
+  line-height: var(--material-theme-display-large-line-height, 64px);
+  letter-spacing: var(--material-theme-display-large-letter-spacing, -0.25px);
+  font-weight: var(--material-theme-display-large-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.new-general {
+  display: flex;
+  flex-direction: row;
+  gap: var(--var-sds-size-space-600, 24px);
+  row-gap: var(--var-sds-size-space-800, 32px);
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.info {
+  display: flex;
+  flex-direction: row;
+  gap: var(--var-sds-size-space-300, 12px);
+  align-items: center;
+  justify-content: flex-start;
+  flex: 1;
+  min-width: 550px;
+  position: relative;
+}
+.picture-new {
+  flex-shrink: 0;
+  width: 222px;
+  height: 222px;
+  position: relative;
+  object-fit: cover;
+}
+.info-picture-new {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  align-self: stretch;
+  flex: 1;
+  position: relative;
+}
+.world-wide-fund-for-nature {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: var(
+    --material-theme-headline-large-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-headline-large-font-size, 32px);
+  line-height: var(--material-theme-headline-large-line-height, 40px);
+  font-weight: var(--material-theme-headline-large-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.an-non-governmental-organization-that-works-in-the-field-of-wilderness-preservation-and-the-reduction-of-human-impact-on-the-environment {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: var(--body-p-font-family, "Montserrat-Regular", sans-serif);
+  font-size: var(--body-p-font-size, 18px);
+  line-height: var(--body-p-line-height, 30px);
+  letter-spacing: var(--body-p-letter-spacing, -0.015em);
+  font-weight: var(--body-p-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.button2 {
+  background: var(--schemes-secondary, #4d6356);
+  border-radius: 24px;
+  padding: 12px 52px 12px 52px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.back-to-the-home-page {
+  color: #ffffff;
+  text-align: center;
+  font-family: var(
+    --material-theme-label-large-font-family,
+    "Roboto-Medium",
+    sans-serif
+  );
+  font-size: var(--material-theme-label-large-font-size, 14px);
+  line-height: var(--material-theme-label-large-line-height, 20px);
+  letter-spacing: var(--material-theme-label-large-letter-spacing, 0.1px);
+  font-weight: var(--material-theme-label-large-font-weight, 500);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.infos {
+  display: flex;
+  flex-direction: row;
+  gap: var(--var-sds-size-space-300, 12px);
+  align-items: center;
+  justify-content: flex-start;
+  flex: 1;
+  min-width: 550px;
+  position: relative;
+}
+.picture-news {
+  flex-shrink: 0;
+  width: 222px;
+  height: 222px;
+  position: relative;
+  object-fit: cover;
+}
+.infos-picture-news {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  align-self: stretch;
+  flex: 1;
+  position: relative;
+}
+.info-picture-news {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  align-self: stretch;
+  flex: 1;
+  position: relative;
+}
+
+/*donate page*/
+
+.have-you-found-a-cause-that-you-are-passionate-about {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-display-large-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-display-large-font-size, 57px);
+  line-height: var(--material-theme-display-large-line-height, 64px);
+  letter-spacing: var(--material-theme-display-large-letter-spacing, -0.25px);
+  font-weight: var(--material-theme-display-large-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.time-for-you-to-become-a-butterfly-follow-the-instructions-on-the-form-below-to-become-one-step-closer-to-offsetting-your-carbon-footprint {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-headline-small-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-headline-small-font-size, 24px);
+  line-height: var(--material-theme-headline-small-line-height, 32px);
+  font-weight: var(--material-theme-headline-small-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.donate-block {
+  background: var(--schemes-secondary-container, #d0e8d7);
+  border-radius: 24px;
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-content: center;
+  width: 100%;
+  flex-shrink: 0;
+  max-width: 1128px;
+  position: relative;
+  box-shadow: var(
+    --drop-shadow-400-box-shadow,
+    0px 4px 4px -4px rgba(12, 12, 13, 0.05),
+    0px 16px 32px -4px rgba(12, 12, 13, 0.1)
+  );
+  overflow: hidden;
+}
+.block-left-pic {
+  flex: 1;
+  height: 774px;
+  min-width: 450px;
+  min-height: 430px;
+  position: relative;
+  object-fit: cover;
+}
+.personal-information {
+  padding: 36px 52px 36px 52px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--var-sds-size-space-800, 32px);
+  align-items: flex-start;
+  justify-content: center;
+  flex: 1;
+  min-width: 450px;
+  position: relative;
+}
+.title-information {
+  display: flex;
+  flex-direction: column;
+  gap: var(--var-sds-size-space-300, 12px);
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.want-to-support-a-charity {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: var(
+    --material-theme-display-small-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-display-small-font-size, 36px);
+  line-height: var(--material-theme-display-small-line-height, 44px);
+  font-weight: var(--material-theme-display-small-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.enter-your-details-below-and-get-ready-to-do-some-good {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: "Montserrat-Light", sans-serif;
+  font-size: 24px;
+  line-height: 36px;
+  letter-spacing: -0.015em;
+  font-weight: 300;
+  position: relative;
+  align-self: stretch;
+}
+.name-information {
+  display: flex;
+  flex-direction: row;
+  gap: var(--var-sds-size-space-600, 24px);
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.name {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 1;
+  position: relative;
+}
+.first-name {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-label-large-font-family,
+    "Roboto-Medium",
+    sans-serif
+  );
+  font-size: var(--material-theme-label-large-font-size, 14px);
+  line-height: var(--material-theme-label-large-line-height, 20px);
+  letter-spacing: var(--material-theme-label-large-letter-spacing, 0.1px);
+  font-weight: var(--material-theme-label-large-font-weight, 500);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.text-bar {
+  background: var(--schemes-on-primary, #ffffff);
+  border-radius: 24px;
+  border-style: solid;
+  border-color: var(--schemes-primary, #246a4b);
+  border-width: 1px;
+  padding: 12px;
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.type-here {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: var(
+    --material-theme-label-large-font-family,
+    "Roboto-Medium",
+    sans-serif
+  );
+  font-size: var(--material-theme-label-large-font-size, 14px);
+  line-height: var(--material-theme-label-large-line-height, 20px);
+  letter-spacing: var(--material-theme-label-large-letter-spacing, 0.1px);
+  font-weight: var(--material-theme-label-large-font-weight, 500);
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.username {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 1;
+  position: relative;
+}
+.last-name {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-label-large-font-family,
+    "Roboto-Medium",
+    sans-serif
+  );
+  font-size: var(--material-theme-label-large-font-size, 14px);
+  line-height: var(--material-theme-label-large-line-height, 20px);
+  letter-spacing: var(--material-theme-label-large-letter-spacing, 0.1px);
+  font-weight: var(--material-theme-label-large-font-weight, 500);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.email-information {
+  display: flex;
+  flex-direction: column;
+  gap: var(--var-sds-size-space-300, 12px);
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.e-mail-address {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-label-large-font-family,
+    "Roboto-Medium",
+    sans-serif
+  );
+  font-size: var(--material-theme-label-large-font-size, 14px);
+  line-height: var(--material-theme-label-large-line-height, 20px);
+  letter-spacing: var(--material-theme-label-large-letter-spacing, 0.1px);
+  font-weight: var(--material-theme-label-large-font-weight, 500);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.charity-information {
+  display: flex;
+  flex-direction: column;
+  gap: var(--var-sds-size-space-300, 12px);
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.charity {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-label-large-font-family,
+    "Roboto-Medium",
+    sans-serif
+  );
+  font-size: var(--material-theme-label-large-font-size, 14px);
+  line-height: var(--material-theme-label-large-line-height, 20px);
+  letter-spacing: var(--material-theme-label-large-letter-spacing, 0.1px);
+  font-weight: var(--material-theme-label-large-font-weight, 500);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.how-much-you-want-to-donate {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: var(
+    --material-theme-label-large-font-family,
+    "Roboto-Medium",
+    sans-serif
+  );
+  font-size: var(--material-theme-label-large-font-size, 14px);
+  line-height: var(--material-theme-label-large-line-height, 20px);
+  letter-spacing: var(--material-theme-label-large-letter-spacing, 0.1px);
+  font-weight: var(--material-theme-label-large-font-weight, 500);
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.button {
+  background: var(--schemes-secondary, #4d6356);
+  color: #ffffff;
+  border-radius: 24px;
+  padding: 12px 52px 12px 52px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.back-to-the-home-page {
+  color: var(--schemes-on-primary, #ffffff);
+  text-align: center;
+  font-family: var(
+    --material-theme-label-large-font-family,
+    "Roboto-Medium",
+    sans-serif
+  );
+
+  font-size: var(--material-theme-label-large-font-size, 14px);
+  line-height: var(--material-theme-label-large-line-height, 20px);
+  letter-spacing: var(--material-theme-label-large-letter-spacing, 0.1px);
+  font-weight: var(--material-theme-label-large-font-weight, 500);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/*donate page*/
+
+/*payment page*/
+
+.you-re-nearly-there {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-display-large-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-display-large-font-size, 57px);
+  line-height: var(--material-theme-display-large-line-height, 64px);
+  letter-spacing: var(--material-theme-display-large-letter-spacing, -0.25px);
+  font-weight: var(--material-theme-display-large-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.just-a-few-more-steps-before-you-turn-into-a-beautiful-butterfly {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-headline-small-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-headline-small-font-size, 24px);
+  line-height: var(--material-theme-headline-small-line-height, 32px);
+  font-weight: var(--material-theme-headline-small-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+
+.payment-details {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: var(
+    --material-theme-display-small-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-display-small-font-size, 36px);
+  line-height: var(--material-theme-display-small-line-height, 44px);
+  font-weight: var(--material-theme-display-small-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.thank-you-for-your-help {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: "Montserrat-Light", sans-serif;
+  font-size: 24px;
+
+  letter-spacing: -0.015em;
+  font-weight: 300;
+  position: relative;
+  align-self: stretch;
+}
+.card-namber {
+  display: flex;
+  flex-direction: column;
+  gap: var(--var-sds-size-space-300, 12px);
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.name-on-card {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-label-large-font-family,
+    "Roboto-Medium",
+    sans-serif
+  );
+  font-size: var(--material-theme-label-large-font-size, 14px);
+  line-height: var(--material-theme-label-large-line-height, 20px);
+  letter-spacing: var(--material-theme-label-large-letter-spacing, 0.1px);
+  font-weight: var(--material-theme-label-large-font-weight, 500);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.how-much-you-want-to-donate {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: var(
+    --material-theme-label-large-font-family,
+    "Roboto-Medium",
+    sans-serif
+  );
+  font-size: var(--material-theme-label-large-font-size, 14px);
+  line-height: var(--material-theme-label-large-line-height, 20px);
+  letter-spacing: var(--material-theme-label-large-letter-spacing, 0.1px);
+  font-weight: var(--material-theme-label-large-font-weight, 500);
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.nom-prenom {
+  display: flex;
+  flex-direction: row;
+  gap: var(--var-sds-size-space-600, 24px);
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.nom {
+  display: flex;
+  flex-direction: column;
+  gap: var(--var-sds-size-space-300, 12px);
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 1;
+  position: relative;
+}
+.mm-yy {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-label-large-font-family,
+    "Roboto-Medium",
+    sans-serif
+  );
+  font-size: var(--material-theme-label-large-font-size, 14px);
+  line-height: var(--material-theme-label-large-line-height, 20px);
+  letter-spacing: var(--material-theme-label-large-letter-spacing, 0.1px);
+  font-weight: var(--material-theme-label-large-font-weight, 500);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.type-here {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: var(
+    --material-theme-label-large-font-family,
+    "Roboto-Medium",
+    sans-serif
+  );
+  font-size: var(--material-theme-label-large-font-size, 14px);
+  line-height: var(--material-theme-label-large-line-height, 20px);
+  letter-spacing: var(--material-theme-label-large-letter-spacing, 0.1px);
+  font-weight: var(--material-theme-label-large-font-weight, 500);
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.prenom {
+  display: flex;
+  flex-direction: column;
+  gap: var(--var-sds-size-space-300, 12px);
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 1;
+  position: relative;
+}
+.cvv {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-label-large-font-family,
+    "Roboto-Medium",
+    sans-serif
+  );
+  font-size: var(--material-theme-label-large-font-size, 14px);
+  line-height: var(--material-theme-label-large-line-height, 20px);
+  letter-spacing: var(--material-theme-label-large-letter-spacing, 0.1px);
+  font-weight: var(--material-theme-label-large-font-weight, 500);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.buttonblock {
+  display: flex;
+  flex-direction: row;
+  gap: var(--var-sds-size-space-300, 12px);
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.go-back {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-label-small-font-family,
+    "Roboto-Medium",
+    sans-serif
+  );
+  font-size: var(--material-theme-label-small-font-size, 11px);
+  line-height: var(--material-theme-label-small-line-height, 16px);
+  letter-spacing: var(--material-theme-label-small-letter-spacing, 0.5px);
+  font-weight: var(--material-theme-label-small-font-weight, 500);
+  text-decoration: underline;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/*payment page*/
+
+
+/*aboutus page*/
+
+
+.frame-5 {
+  display: flex;
+  flex-direction: row;
+  gap: 36px;
+  align-items: center;
+  justify-content: flex-end;
+  flex-shrink: 0;
+  position: relative;
+}
+
+
+
+.the-butterfly-effect-a-sustainable-choice {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-display-large-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-display-large-font-size, 57px);
+  line-height: var(--material-theme-display-large-line-height, 64px);
+  letter-spacing: var(--material-theme-display-large-letter-spacing, -0.25px);
+  font-weight: var(--material-theme-display-large-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.empowering-your-impact-one-carbon-footprint-at-a-time {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-headline-small-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-headline-small-font-size, 24px);
+  line-height: var(--material-theme-headline-small-line-height, 32px);
+  font-weight: var(--material-theme-headline-small-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.personal-information {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+  flex-shrink: 0;
+  max-width: 1128px;
+  position: relative;
+}
+
+
+.title-information {
+  padding: 36px 0px 36px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--var-sds-size-space-1600, 64px);
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.the-butterfly-effect-is-more-than-just-a-carbon-offset-platform-it-s-a-gateway-to-positive-change-by-choosing-to-offset-your-carbon-footprint-with-us-you-re-not-only-mitigating-climate-change-but-also-directly-contributing-to-causes-you-care-about {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: var(
+    --material-theme-body-large-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-body-large-font-size, 16px);
+  line-height: var(--material-theme-body-large-line-height, 24px);
+  letter-spacing: var(--material-theme-body-large-letter-spacing, 0.5px);
+  font-weight: var(--material-theme-body-large-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.frame-14778 {
+  padding: 24px 0px 24px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.pic {
+  flex: 1;
+  height: 387px;
+  min-width: 445px;
+  position: relative;
+
+  object-fit: cover;
+}
+.frame-14780 {
+  padding: 0px 72px 0px 72px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 1;
+  min-width: 445px;
+  position: relative;
+}
+.how-it-works {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: var(
+    --material-theme-display-small-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-display-small-font-size, 36px);
+  line-height: var(--material-theme-display-small-line-height, 44px);
+  font-weight: var(--material-theme-display-small-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.list {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: var(
+    --material-theme-body-large-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-body-large-font-size, 16px);
+  line-height: var(--material-theme-body-large-line-height, 24px);
+  letter-spacing: var(--material-theme-body-large-letter-spacing, 0.5px);
+  font-weight: var(--material-theme-body-large-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.frame-147802 {
+  padding: var(--var-sds-size-space-600, 24px) 0px
+    var(--var-sds-size-space-600, 24px) 0px;
+  display: flex;
+  flex-direction: row;
+  gap: var(--var-sds-size-space-600, 24px);
+  row-gap: 24px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.why-choose-the-butterfly-effect {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: var(
+    --material-theme-display-small-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-display-small-font-size, 36px);
+  line-height: var(--material-theme-display-small-line-height, 44px);
+  font-weight: var(--material-theme-display-small-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.transparency-we-believe-in-transparency-every-project-we-support-is-carefully-vetted-and-monitored-to-ensure-maximum-impact-impactful-partnerships-we-collaborate-with-renowned-organizations-working-on-the-frontlines-of-environmental-and-social-change-personalized-impact-choose-the-causes-that-resonate-with-you-whether-it-s-climate-action-biodiversity-conservation-or-social-justice {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: var(
+    --material-theme-body-large-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-body-large-font-size, 16px);
+  line-height: var(--material-theme-body-large-line-height, 24px);
+  letter-spacing: var(--material-theme-body-large-letter-spacing, 0.5px);
+  font-weight: var(--material-theme-body-large-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.frame-14781 {
+  padding: var(--var-sds-size-space-600, 24px) 0px
+    var(--var-sds-size-space-600, 24px) 0px;
+  display: flex;
+  flex-direction: row;
+  gap: var(--var-sds-size-space-600, 24px);
+  row-gap: 24px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.join-the-movement {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: var(
+    --material-theme-display-small-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-display-small-font-size, 36px);
+  line-height: var(--material-theme-display-small-line-height, 44px);
+  font-weight: var(--material-theme-display-small-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.by-choosing-the-butterfly-effect-you-re-not-just-offsetting-your-carbon-footprint-you-re-making-a-tangible-difference-together-we-can-create-a-more-sustainable-future {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: var(
+    --material-theme-body-large-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-body-large-font-size, 16px);
+  line-height: var(--material-theme-body-large-line-height, 24px);
+  letter-spacing: var(--material-theme-body-large-letter-spacing, 0.5px);
+  font-weight: var(--material-theme-body-large-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.coorprateweb {
+  padding: var(--var-sds-size-space-1200, 48px) 
+    var(--var-sds-size-space-1200, 48px);
+  display: flex;
+
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+  flex-shrink: 0;
+  position: relative;
+}
+/* 滚动内容的容器 */
+.logo-container {
+  display: flex;
+  animation: scroll 18s linear infinite;
+}
+
+
+.weblogo {
+  flex-shrink: 0;
+  width: 100px;
+  height: 100px;
+  position: relative;
+  object-fit: cover;
+  margin: 0 10px; 
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-25%);
+  }
+}
+
+.button-dec {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.back-to-the-home-page {
+  color: var(--schemes-on-primary, #ffffff);
+  text-align: center;
+  font-family: var(
+    --material-theme-label-large-font-family,
+    "Roboto-Medium",
+    sans-serif
+  );
+  font-size: var(--material-theme-label-large-font-size, 14px);
+  line-height: var(--material-theme-label-large-line-height, 20px);
+  letter-spacing: var(--material-theme-label-large-letter-spacing, 0.1px);
+  font-weight: var(--material-theme-label-large-font-weight, 500);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/*achievement page*/
+
+.woohoo-you-ve-done-it {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-display-large-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-display-large-font-size, 57px);
+  line-height: var(--material-theme-display-large-line-height, 64px);
+  letter-spacing: var(--material-theme-display-large-letter-spacing, -0.25px);
+  font-weight: var(--material-theme-display-large-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.you-have-now-transformed-into-a-beautiful-butterfly-sit-back-and-watch-the-effects-happen {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: center;
+  font-family: var(
+    --material-theme-headline-small-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-headline-small-font-size, 24px);
+  line-height: var(--material-theme-headline-small-line-height, 32px);
+  font-weight: var(--material-theme-headline-small-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+
+.pic-achieve{
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 774px;
+  position: relative;
+  object-fit: cover;
+}
+
+.look-at-all-these-supporters {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: var(
+    --material-theme-display-small-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-display-small-font-size, 36px);
+  line-height: var(--material-theme-display-small-line-height, 44px);
+  font-weight: var(--material-theme-display-small-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.so-many-other-people-like-you-are-passionate-about-saving-wildlife-just-remember-that-when-lots-of-people-do-small-things-it-makes-a-big-impact {
+  color: var(--schemes-on-primary-container, #002113);
+  text-align: left;
+  font-family: var(
+    --material-theme-body-large-font-family,
+    "Roboto-Regular",
+    sans-serif
+  );
+  font-size: var(--material-theme-body-large-font-size, 16px);
+  line-height: var(--material-theme-body-large-line-height, 24px);
+  letter-spacing: var(--material-theme-body-large-letter-spacing, 0.5px);
+  font-weight: var(--material-theme-body-large-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.picture-persannel-participate {
+  display: flex;
+  flex-direction: row;
+  gap: 36px;
+  align-items: flex-start;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.personpic {
+  flex-shrink: 0;
+  width: 194px;
+  height: 168px;
+  position: relative;
+  object-fit: cover;
+}
+
+.descover-about-us {
+  width: 100%;
+  text-align: center;
+  font-family: var(
+    --material-theme-label-large-font-family,
+    "Roboto-Medium",
+    sans-serif
+  );
+  font-size: var(--material-theme-label-large-font-size, 14px);
+  line-height: var(--material-theme-label-large-line-height, 20px);
+  letter-spacing: var(--material-theme-label-large-letter-spacing, 0.1px);
+  font-weight: var(--material-theme-label-large-font-weight, 500);
+  position: relative;
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+}
