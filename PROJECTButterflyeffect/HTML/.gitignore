@@ -1,0 +1,22 @@
+# --- IDE & Éditeurs ---
+.vscode/
+.idea/
+*.swp
+*.sublime-project
+*.sublime-workspace
+
+# --- Système d'exploitation ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs et fichiers temporaires ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Dossiers de dépendances (si vous en utilisez) ---
+node_modules/
+dist/
+build/

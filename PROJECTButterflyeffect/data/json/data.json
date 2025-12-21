@@ -1,0 +1,64 @@
+{
+    "services": [
+        {
+            "nom": "Service Admissions",
+            "email": "admissions@efrei.fr",
+            "tel": "01 46 77 46 77",
+            "bureau": "Bâtiment A - RDC"
+        },
+        {
+            "nom": "Relations Internationales",
+            "email": "international@efrei.fr",
+            "tel": "01 46 77 45 12",
+            "bureau": "Espace Monde - Bâtiment B"
+        },
+        {
+            "nom": "Direction des Études",
+            "email": "etudes@efrei.fr",
+            "tel": "01 46 77 46 20",
+            "bureau": "Bâtiment C - 1er Étage"
+        },
+        {
+            "nom": "Pôle Alternance & Stages",
+            "email": "entreprises@efrei.fr",
+            "tel": "01 88 28 90 00",
+            "bureau": "Bâtiment A - 2ème Étage"
+        },
+        {
+            "nom": "Scolarité Cycle Ingénieur",
+            "email": "scolarite@efrei.fr",
+            "tel": "01 46 77 46 30",
+            "bureau": "Guichet Unique - Bâtiment A"
+        },
+        {
+            "nom": "Service Informatique (DSI)",
+            "email": "support@efrei.fr",
+            "tel": "01 46 77 46 00",
+            "bureau": "Bâtiment B - Niveau -1"
+        },
+        {
+            "nom": "Efrei Entrepreneurs",
+            "email": "incubateur@efrei.fr",
+            "tel": "01 46 77 46 44",
+            "bureau": "Hub Innovation"
+        },
+        {
+            "nom": "Service Logement",
+            "email": "logement@efrei.fr",
+            "tel": "01 46 77 46 05",
+            "bureau": "Accueil Central"
+        },
+        {
+            "nom": "Bureau des Élèves (BDE)",
+            "email": "bde@efrei.fr",
+            "tel": "01 46 77 46 99",
+            "bureau": "Foyer Étudiant"
+        },
+        {
+            "nom": "Communication & Événements",
+            "email": "communication@efrei.fr",
+            "tel": "01 46 77 46 15",
+            "bureau": "Bâtiment A - 3ème Étage"
+        }
+    ]
+}

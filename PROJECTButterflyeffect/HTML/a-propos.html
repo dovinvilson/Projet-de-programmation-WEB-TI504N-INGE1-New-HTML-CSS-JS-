@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <link rel="stylesheet" href="../css/style.css" /> 
+    
+    <title>Cours et Formations - Département Informatique EFREI</title> 
+    
+</head>
+
+<body class="page-formations">
+    
+    <header class="site-header">
+        <div class="header-conteneur">
+            
+            <a href="index.html" class="brand-logo">
+                <img class="logo-img" src="../media/images/logo_efrei.png" alt="Logo EFREI" /> 
+                <span class="site-titre">Informatique</span> 
+            </a>
+            
+            <nav class="nav-principale">
+                <ul>
+                    <li><a href="index.html" >Accueil</a></li> 
+                    <li><a href="cours.html" >Cours et Formations</a></li>
+                    <li><a href="equipe.html">Équipe Enseignante</a></li>
+                    <li><a href="a-propos.html" class="active">À Propos</a></li> 
+                </ul>
+            </nav>
+                    <div class="header-actions">
+            <a href="https://www.efrei.fr/candidature/" target="_blank" class="btn-action btn-candidat">Candidater</a>
+            <a href="https://www.myefrei.fr/" target="_blank" class="btn-action btn-login">Se connecter</a>
+        </div>
+        </div>
+    </header>
+
+    <main class="main-contenu">
+        <section class="section-hero-groupe">
+            <div class="overlay-text">
+                <h1>Ingénierie & Développement Web</h1>
+                <p class="tagline">Projet Académique T1504N-INGE1-New</p>
+            </div>
+            <div class="grille-auteurs-premium">
+                <article class="carte-auteur-full">
+                    <div class="avatar-cercle">TM</div>
+                    <h3>Tchoffo Manfouo</h3>
+                    <p class="role-auteur">Chef de Projet & Architecture</p>
+                    <p class="description-auteur">Expertise en structuration HTML5 et gestion des flux de données.</p>
+                </article>
+
+                <article class="carte-auteur-full">
+                    <div class="avatar-cercle">MS</div>
+                    <h3>Mathivanan Simbsan</h3>
+                    <p class="role-auteur">Designer UI/UX & Systèmes CSS</p>
+                    <p class="description-auteur">Spécialiste du Responsive Design et de la charte graphique institutionnelle.</p>
+                </article>
+
+                <article class="carte-auteur-full">
+                    <div class="avatar-cercle">MT</div>
+                    <h3>Meriem Tih</h3>
+                    <p class="role-auteur">Ingénieure Data & Qualité</p>
+                    <p class="description-auteur">Responsable de l'intégration JSON et de la validation des scripts JS.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-services-json">
+            <div class="titre-bloc">
+                <h2>Service de la scolarité, des admissions et autres services</h2>
+                <p>Consultez les coordonnées des 10 services clés de l'EFREI (Données chargées via <code>data.json</code>)</p>
+            </div>
+            <div id="liste-services-dynamique" class="grille-services">
+                <p class="chargement">Chargement des services en cours...</p>
+            </div>
+        </section>
+
+        <section class="section-formulaire-complet">
+            <div class="container-form">
+                <div class="form-sidebar">
+                    <h3>Besoin d'aide ?</h3>
+                    <p>Sélectionnez le service approprié pour être redirigé vers le bon interlocuteur.</p>
+                    <ul class="liste-liens-utiles">
+                        <li><a href="https://www.efrei.fr/vie-etudiante/" target="_blank">→ Vie Étudiante</a></li>
+                        <li><a href="https://www.efrei.fr/international/" target="_blank">→ Mobilité Internationale</a></li>
+                        <li><a href="https://www.efrei.fr/entreprises/" target="_blank">→ Relations Entreprises</a></li>
+                    </ul>
+                </div>
+
+                <div class="form-main">
+                    <h2>Formulaire de Contact Officiel</h2>
+                    <form id="contact-multiservice" class="form-grid">
+                        <div class="input-row">
+                            <input type="text" id="nom-complet" placeholder="Nom et Prénom" required>
+                            <input type="email" id="email-pro" placeholder="Email institutionnel (@efrei.net)" required>
+                        </div>
+                        
+                        <div class="input-full">
+                            <label for="select-service">Service à contacter :</label>
+                            <select id="select-service" required>
+                                <option value="">-- Choisir un service --</option>
+                                <option value="scolarite">Scolarité / Inscriptions</option>
+                                <option value="international">Relations Internationales</option>
+                                <option value="stages">Bureau des Stages</option>
+                                <option value="alternance">Pôle Alternance</option>
+                                <option value="dsi">Support Informatique (DSI)</option>
+                                <option value="autre">Autre demande</option>
+                            </select>
+                        </div>
+
+                        <div class="input-full">
+                            <textarea id="message-text" rows="6" placeholder="Décrivez votre demande avec précision..." required></textarea>
+                        </div>
+
+                        <div class="checkbox-rgpd">
+                            <input type="checkbox" id="rgpd" required>
+                            <label for="rgpd">J'accepte que mes données soient traitées dans le cadre de ma demande.</label>
+                        </div>
+
+                        <button type="submit" class="btn-envoyer">Envoyer la demande au service</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-info">
+                <p><strong>Projet T1504N-INGE1-New</strong></p>
+                <p>EFREI Paris - École d'ingénieurs du numérique</p>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 | Tchoffo Manfouo | Mathivanan Simbsan | Meriem Tih</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/scripts.js"></script> 
+</body>
+</html>
+ 

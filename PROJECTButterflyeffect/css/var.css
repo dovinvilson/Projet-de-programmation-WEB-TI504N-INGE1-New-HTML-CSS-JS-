@@ -1,0 +1,37 @@
+/* ============================================================
+   VARIABLES GLOBALES - PROJET T1504N-INGE1-New
+   Centralisation des styles pour une maintenance professionnelle
+   ============================================================ */
+
+:root {
+    /* --- PALETTE DE COULEURS OFFICIELLES --- */
+    --primary-blue: #004a99;       /* Bleu EFREI principal */
+    --primary-dark: #002d5f;       /* Bleu foncé pour les hovers */
+    --accent-red: #e63946;         /* Rouge pour les alertes et accents */
+    --white: #ffffff;              /* Blanc pur */
+    --light-gray: #f4f7fa;         /* Fond de page léger */
+    --border-gray: #dcdde1;        /* Couleur des bordures et séparateurs */
+    
+    /* --- TYPOGRAPHIE ET TEXTE --- */
+    --text-main: #2c3e50;          /* Couleur de texte principale (lisibilité) */
+    --text-muted: #636e72;         /* Texte secondaire (bio, descriptions) */
+    --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    /* --- SYSTÈME DE GRILLE ET DIMENSIONS --- */
+    --container-max-width: 1100px; /* Largeur maximale du contenu */
+    --section-padding: 60px 20px;  /* Espacement vertical des sections */
+    --card-padding: 25px;          /* Espacement interne des cartes */
+    
+    /* --- COMPOSANTS UI (ARRONDIS ET OMBRES) --- */
+    --radius-sm: 4px;              /* Pour les boutons et inputs */
+    --radius-md: 12px;             /* Pour les cartes de membres/services */
+    --radius-lg: 20px;             /* Pour les grandes sections arrondies */
+    
+    /* Ombres portées pour le relief */
+    --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --shadow-strong: 0 12px 24px rgba(0, 0, 0, 0.15);
+
+    /* --- ANIMATIONS --- */
+    --transition-speed: 0.3s;
+    --transition-curve: cubic-bezier(0.4, 0, 0.2, 1);
+}

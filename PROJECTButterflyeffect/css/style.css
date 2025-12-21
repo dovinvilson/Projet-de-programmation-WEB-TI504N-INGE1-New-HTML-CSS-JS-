@@ -1,0 +1,1681 @@
+/* TOUT EN HAUT DU FICHIER STYLE.CSS */
+@import url('var.css'); 
+
+/* Ensuite, tu mets les règles globales */
+body {
+    background-color: var(--light-gray);
+    color: var(--text-main);
+    font-family: var(--font-main);
+    margin: 0;
+    padding: 0;
+}
+
+/* Puis tes composants réutilisables */
+.carte-membre, .service-card-dynamique {
+    background: var(--white);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-soft);
+    padding: var(--card-padding);
+    transition: var(--transition-speed) var(--transition-curve);
+}
+
+.carte-membre:hover {
+    box-shadow: var(--shadow-strong);
+    transform: translateY(-5px);
+}
+
+.btn-action {
+    background-color: var(--primary-blue);
+    border-radius: var(--radius-sm);
+    color: var(--white);
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* Le reste de ton code CSS actuel vient après... */
+
+
+/* ================================================= */
+/* 0. RESET / FONDAMENTAUX & VARIABLES (Clean Code) */
+/* ================================================= */
+:root {
+    --color-primary: #003366; /* Bleu Profond EFREI (Principal) */
+    --color-secondary: #ffcc00; /* Jaune/doré (Accentuation) */
+    --color-text: #333;
+    --color-background: #f4f4f9;
+    --font-main: 'Arial', sans-serif;
+}
+
+/* Réinitialisation de base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: none;
+    text-decoration: none;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--color-text);
+    background-color: var(--color-background);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Fixe le problème des puces verticales et de l'alignement des listes */
+menu, ol, ul {
+    list-style-type: none; 
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    color: var(--color-primary);
+    transition: color 0.3s;
+}
+
+/* ================================================= */
+/* 1. HEADER (EN-TÊTE) - Horizontal et Professionnel */
+/* ================================================= */
+
+.site-header {
+    background-color: var(--color-primary); 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
+}
+
+.header-conteneur {
+    display: flex; /* HORIZONTALITÉ 1: Aligne le logo/titre et la nav */
+    justify-content: space-between; 
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 10px 20px;
+}
+
+/* Logo & Titre */
+.brand-logo {
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.logo-img {
+    height: 35px; /* Taille ajustée */
+    margin-right: 10px;
+}
+
+.site-titre {
+    font-size: 1.4em; 
+    font-weight: 700;
+    color: white;
+}
+
+/* Navigation */
+.nav-principale ul {
+    display: flex; /* HORIZONTALITÉ 2: Aligne les liens (li) */
+    gap: 25px; 
+}
+
+.nav-principale a {
+    color: white; 
+    font-size: 1em; 
+    padding: 8px 12px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s, border-bottom 0.3s; 
+}
+
+.nav-principale a:hover {
+    color: var(--color-secondary); 
+    border-bottom: 2px solid var(--color-secondary);
+}
+
+.nav-principale a.active {
+    color: var(--color-secondary);
+    border-bottom: 2px solid var(--color-secondary);
+}
+
+/* ================================================= */
+/* 2. STYLE CARROUSEL DYNAMIQUE (JS) - AJUSTEMENTS */
+/* ================================================= */
+
+.slider-container {
+    position: relative;
+    width: 100%;
+    max-width: 1400px; /* MODIFIÉ: Augmenté pour élargir l'image */
+    margin: 30px auto; 
+    overflow: hidden;
+    border-radius: 8px; 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15); 
+}
+
+.slide {
+    width: 100%;
+    flex-shrink: 0; 
+    position: relative;
+    display: none; 
+}
+
+.slide.active-slide {
+    display: block;
+}
+
+.slide img {
+    width: 100%;
+    height: 550px; /* MODIFIÉ: Augmenté la hauteur des images */
+    object-fit: cover;
+}
+
+/* Flèches de Contrôle (Blanches, Discrètes et Rondes) */
+.slider-control {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    
+    background: rgba(0, 0, 0, 0.2); /* Fond semi-transparent discret */
+    color: white; /* Flèches en blanc */
+    
+    padding: 10px 10px; /* Rendu plus fin */
+    cursor: pointer;
+    z-index: 10;
+    font-size: 2.5em; /* Grande taille des icônes */
+    border-radius: 50%; /* Rendu circulaire */
+    opacity: 0.9;
+    transition: background-color 0.3s, opacity 0.3s;
+}
+
+.slider-control:hover {
+    background: rgba(255, 255, 255, 0.2); /* Rendu plus visible au survol */
+    opacity: 1;
+}
+
+.prev {
+    left: 20px;
+}
+
+.next {
+    right: 20px;
+}
+
+.slider-dots {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 20; 
+}
+
+.dot {
+    height: 10px; 
+    width: 10px;
+    margin: 0 5px;
+    background-color: #aaa; 
+    border-radius: 50%;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.dot.active {
+    background-color: var(--color-secondary); 
+    border: 1px solid var(--color-primary); 
+}
+
+/* ================================================= */
+/* 3. STYLES POUR LA PAGE D'ACCUEIL (MAIN CONTENT) */
+/* ================================================= */
+.main-contenu {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.section-intro h1 {
+    font-size: 2.5em;
+    color: var(--color-primary);
+}
+
+.section-technologies h2 {
+    text-align: center;
+    color: var(--color-primary);
+    border-bottom: 3px solid var(--color-secondary);
+    width: fit-content;
+    display: block;
+    margin: 0 auto 30px auto;
+    padding-bottom: 5px;
+}
+
+.techno-list {
+    display: flex; /* HORIZONTALITÉ 3: Aligne les cartes technologies */
+    justify-content: space-around;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.techno-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    flex: 1; 
+    min-width: 250px;
+    max-width: 350px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.techno-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.techno-card h3 {
+    color: var(--color-secondary);
+}
+
+.section-cta {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.bouton-primaire {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+    padding: 12px 25px;
+    /* AJOUT : Transition pour le hover doux */
+    transition: background-color 0.3s;
+}
+
+.bouton-primaire:hover {
+    background-color: #ffd700; 
+}
+
+
+/* ================================================= */
+/* 4. STYLE DU FOOTER */
+/* ================================================= */
+
+.footer {
+    background-color: #222;
+    color: #ccc;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.footer nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+/* ================================================= */
+/* 5. DESIGN RESPONSIVE (Obligatoire) */
+/* ================================================= */
+
+@media (max-width: 768px) {
+    /* Header s'empile verticalement */
+    .header-conteneur {
+        flex-direction: column; 
+    }
+    .nav-principale ul {
+        flex-direction: column; 
+        gap: 10px; 
+    }
+    
+    /* Cartes techno s'empilent verticalement */
+    .techno-list {
+        flex-direction: column; 
+        align-items: center;
+    }
+    .techno-card {
+        max-width: 90%;
+        width: 100%;
+    }
+
+    /* Carrousel s'adapte */
+    .slide img {
+        height: 300px; /* Réduction de la hauteur pour mobile */
+    }
+}
+
+
+/* ================================================= */
+/* 2. STYLE CARROUSEL DYNAMIQUE (JS) - AJUSTEMENTS ULTRA FINALS */
+/* ================================================= */
+
+.slider-container {
+    position: relative;
+    width: 100%;
+    /* MODIFICATION : Taille réduite */
+    max-width: 800px; 
+    margin: 30px auto 60px auto; 
+    overflow: hidden;
+    border-radius: 8px; 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+    margin-bottom: 20px; 
+}
+
+.slide img {
+    width: 100%;
+    /* MODIFICATION : Hauteur réduite */
+    height: 400px; 
+    object-fit: cover;
+}
+
+/* Style de la Légende (Titre) du Carrousel */
+.slide-caption {
+    position: absolute;
+    top: 0; 
+    left: 0;
+    right: 0;
+    
+    /* Style pour le rendre visible */
+    background: rgba(0, 51, 102, 0.85); /* Rendu un peu plus foncé */
+    color: white;
+    padding: 10px 15px; /* Réduit légèrement le padding */
+    font-size: 1.4em; 
+    font-weight: bold; /* Rendu plus foncé/gras */
+    text-align: center; /* Centré */
+    z-index: 5;
+    
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Position des points de navigation */
+.slider-dots {
+    position: absolute;
+    /* CHANGEMENT CLÉ : Éloigné de l'image */
+    bottom: 5px; 
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 20; 
+}
+
+/* ================================================= */
+/* 3.1. STYLE SECTION TRIPLE VIDÉO */
+/* (Remplacez ou ajoutez cette section) */
+/* ================================================= */
+
+.section-presentation-video {
+    /* Anciennement 20px, réduisons-le ou supprimons-le */
+    padding: 40px 0;
+    margin-top: 0; /* AJUSTEMENT CLÉ : Supprime la marge en haut pour remonter la section */
+    background-color: var(--color-background); 
+}
+
+.section-presentation-video h2 {
+    text-align: center;
+    color: var(--color-primary);
+    margin-bottom: 40px;
+    font-size: 2.5em;
+}
+
+/* Conteneur principal pour l'alignement horizontal des cartes */
+.video-gallery {
+    display: flex;
+    gap: 30px; /* Espace entre les vidéos */
+    justify-content: center;
+    flex-wrap: wrap; /* Permet aux cartes de s'empiler sur mobile */
+}
+
+.video-card {
+    flex: 1; 
+    min-width: 280px; /* Taille minimale pour mobile */
+    max-width: 350px; /* Taille maximale sur bureau */
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.video-wrapper {
+    width: 100%;
+    height: auto;
+}
+
+.video-card video {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.video-card h3 {
+    color: var(--color-primary);
+    font-size: 1.2em;
+    margin: 15px 10px 10px 10px;
+}
+
+.video-card p {
+    padding: 0 15px;
+    font-size: 0.95em;
+    color: var(--color-text);
+}
+
+.video-date {
+    display: block;
+    font-size: 0.8em;
+    color: #666;
+    background-color: #f0f0f0;
+    padding: 5px 0;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* Responsive pour les tablettes et mobiles */
+@media (max-width: 768px) {
+    .video-gallery {
+        flex-direction: column; 
+        align-items: center;
+    }
+    .video-card {
+        max-width: 90%;
+        margin-bottom: 20px;
+    }
+}
+/* ... (Le reste du CSS Carrousel reste inchangé) ... */
+
+/* ================================================= */
+/* 3.1. STYLE SECTION TRIPLE VIDÉO - CORRECTION FINALE */
+/* ================================================= */
+
+/* ... (Règles précédentes : .section-presentation-video, .video-gallery, .video-card, etc.) ... */
+
+.video-wrapper {
+    width: 100%;
+    /* Règle Clé : Pour maintenir un ratio d'aspect 16:9 */
+    position: relative;
+    padding-top: 56.25%; /* 56.25% de la largeur = ratio 16:9 */
+    height: 0;
+    overflow: hidden;
+}
+
+.video-card video {
+    /* Positionne la vidéo dans le wrapper avec le bon ratio */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover; /* Assure que la vidéo couvre l'espace sans déformation */
+}
+
+/* Les autres règles .video-card p, .video-date, etc. restent inchangées */
+
+/* ================================================= */
+/* 4. STYLE SECTION FORMATION PAR NIVEAUX */
+/* ================================================= */
+
+.section-formation-niveaux {
+    padding: 40px 0;
+    text-align: center;
+}
+
+.section-formation-niveaux .titre-principal {
+    color: var(--color-primary);
+    font-size: 2.2em;
+    margin-bottom: 10px;
+}
+
+.introduction-niveaux {
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    font-size: 1.1em;
+    color: var(--color-text);
+}
+
+/* Conteneur des trois colonnes */
+.niveaux-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.niveau-card {
+    flex: 1;
+    min-width: 250px;
+    background-color: #ffffff;
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+    padding: 25px;
+    text-align: left;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.niveau-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.niveau-icone {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    color: var(--color-primary); /* Utilisation de la couleur principale */
+}
+
+.niveau-card h3 {
+    color: var(--color-primary-dark);
+    margin-bottom: 10px;
+}
+
+.niveau-card ul {
+    list-style-type: '— '; 
+    padding-left: 20px;
+    margin-top: 15px;
+    font-size: 0.9em;
+}
+
+/* Responsive pour les tablettes et mobiles */
+@media (max-width: 900px) {
+    .niveaux-list {
+        flex-direction: column;
+        align-items: center;
+    }
+    .niveau-card {
+        max-width: 90%;
+    }
+}
+
+/* ================================================= */
+/* 1.1. STYLE SECTION PITCH ÉTUDIANT (NOUVEAU) */
+/* ================================================= */
+
+.section-pitch-etudiant {
+    padding: 60px 20px;
+    background-color: #f8f9fa; /* Fond très clair pour la mettre en valeur */
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; /* Alignement en haut pour la structure */
+    gap: 40px;
+    max-width: 1200px; /* Aligné sur la largeur du reste de la page */
+    margin: 0 auto;
+}
+
+.pitch-texte {
+    flex: 2; /* Prend deux parts d'espace */
+    padding-right: 30px;
+    border-right: 2px solid var(--color-primary-light); /* Séparateur visuel élégant */
+}
+
+.pitch-texte h1 {
+    color: var(--color-primary-dark);
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.slogan-principal {
+    font-size: 1.2em;
+    color: var(--color-text);
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.pitch-avantages {
+    flex: 1; /* Prend une part d'espace */
+}
+
+.pitch-avantages h2 {
+    color: var(--color-accent); /* Couleur vive pour attirer l'attention */
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
+
+.pitch-avantages ul {
+    list-style: none;
+    padding: 0;
+}
+
+.pitch-avantages li {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border-left: 5px solid var(--color-accent); /* Bordure colorée pour l'esthétique */
+    font-size: 1em;
+    line-height: 1.4;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.pitch-avantages li strong {
+    color: var(--color-primary);
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Bouton secondaire pour le pitch */
+.bouton-secondaire {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: var(--color-primary);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.bouton-secondaire:hover {
+    background-color: var(--color-primary-dark);
+}
+
+/* Responsive pour les mobiles */
+@media (max-width: 768px) {
+    .section-pitch-etudiant {
+        flex-direction: column;
+        padding: 40px 15px;
+    }
+    .pitch-texte {
+        padding-right: 0;
+        border-right: none;
+        border-bottom: 2px solid var(--color-primary-light);
+        padding-bottom: 30px;
+        margin-bottom: 30px;
+    }
+}
+/* ================================================= */
+/* 1.1. STYLE SECTION PITCH ÉTUDIANT - DOUBLE BLOC INVERSÉ */
+/* ================================================= */
+
+.section-pitch-etudiant {
+    padding: 60px 0; 
+    background-color: #f8f9fa; 
+}
+
+.pitch-conteneur {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.pitch-bloc {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch; /* Assure que les colonnes ont la même hauteur */
+    gap: 40px;
+    margin-bottom: 60px; /* Espace entre les deux blocs */
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Structure des blocs */
+.bloc-texte {
+    flex: 3; /* Prend plus de place pour le texte */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centrer le texte verticalement */
+}
+
+.bloc-image-wrapper {
+    flex: 2; /* Prend moins de place pour l'image */
+    overflow: hidden;
+    border-radius: 7px;
+    
+    /* Force l'image à remplir la hauteur du bloc pour un look rectangulaire */
+    height: 100%; 
+    min-height: 250px; /* Hauteur minimale pour les images */
+}
+
+.image-bloc {
+    width: 100%;
+    height: 100%; 
+    display: block;
+    object-fit: cover; 
+}
+
+/* Styles du texte principal */
+.bloc-texte h1 {
+    color: var(--color-primary-dark);
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.bloc-texte h2 {
+    color: var(--color-primary-dark);
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.slogan-principal {
+    font-size: 1.2em;
+    color: var(--color-text);
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+/* Styles des avantages */
+.pitch-avantages ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.pitch-avantages li {
+    padding: 10px 0;
+    border-bottom: 1px dashed #eee;
+    font-size: 1em;
+    line-height: 1.4;
+}
+.pitch-avantages li:last-child {
+    border-bottom: none;
+}
+.pitch-avantages li strong {
+    color: var(--color-primary);
+    display: block;
+    margin-bottom: 3px;
+}
+
+/* Bouton Découvrir */
+.bouton-pitch-bas {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: var(--color-primary);
+    color: rgb(238, 239, 241);
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.bouton-pitch-bas:hover {
+    background-color: var(--color-primary-dark);
+}
+
+/* Responsive pour mobile: empilement vertical */
+@media (max-width: 900px) {
+    .pitch-bloc {
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+    }
+    
+    /* Inversion de l'ordre pour le Bloc 1 (Image avant Texte sur mobile) */
+    .pitch-bloc-1 .bloc-texte {
+        order: 1; 
+    }
+    .pitch-bloc-1 .bloc-image-wrapper {
+        order: 0;
+    }
+    
+    .bloc-image-wrapper {
+        min-height: 250px;
+    }
+}
+
+
+/* ================================================= */
+/* STYLE SECTION EVENEMENTS & ACTUS (Pour la page d'accueil) */
+/* ================================================= */
+
+.section-evenements {
+    padding: 60px 0; 
+    background-color: #ffffff; /* Fond blanc si le reste de la page est gris clair */
+}
+
+.intro-evenement {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.intro-evenement .titre-principal {
+    color: var(--color-primary-dark);
+    font-size: 2.2em;
+    margin-bottom: 10px;
+}
+
+.introduction-text {
+    max-width: 900px;
+    margin: 0 auto;
+    font-size: 1.1em;
+    color: #666;
+}
+
+/* Grille pour les cartes */
+.evenements-list-card {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 0 20px;
+}
+
+.evenement-card {
+    background-color: #f7f7f7;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.evenement-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.evenement-image-wrapper {
+    height: 200px; /* Hauteur fixe pour toutes les images */
+    overflow: hidden;
+}
+
+.image-evenement {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Assure que l'image remplisse l'espace */
+    display: block;
+}
+
+.evenement-texte {
+    padding: 20px;
+}
+
+.titre-evenement {
+    color: var(--color-primary);
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+
+.description-evenement {
+    font-size: 0.95em;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.evenement-texte ul {
+    list-style: none;
+    padding: 0;
+    font-size: 0.9em;
+    color: #555;
+}
+
+.evenement-texte ul li {
+    margin-bottom: 5px;
+    padding-left: 15px;
+    position: relative;
+}
+
+.evenement-texte ul li::before {
+    content: "•"; /* Petit point décoratif */
+    color: var(--color-accent);
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .evenements-list-card {
+        padding: 0 10px;
+    }
+}
+
+/* ================================================= */
+/* STYLE SURLEVEUR JAUNE */
+/* ================================================= */
+
+/* ================================================= */
+/* STYLE SOULIGNEMENT JAUNE (Trait seul) */
+/* ================================================= */
+
+.surligneur-jaune {
+    /* 1. Applique le style de soulignement */
+    text-decoration: underline; 
+    
+    /* 2. Définit la couleur du soulignement en jaune */
+    text-decoration-color: #ffc107; 
+    
+    /* 3. Définit l'épaisseur du trait pour le rendre visible comme un surligneur */
+    text-decoration-thickness: 5px; 
+    
+    /* 4. Éloigne légèrement le trait du texte (optionnel, pour un meilleur look) */
+    text-underline-offset: 3px; 
+    
+    /* Assure que la couleur du texte est héritée de son parent (h1) */
+    color: inherit; 
+    
+    /* Supprime toute couleur de fond qui aurait pu rester */
+    background-color: transparent !important; 
+}
+
+
+/* ================================================= */
+/* STYLE PAGE COURS ET FORMATIONS - 3 PHASES (SECTION 1) */
+/* ================================================= */
+
+.section-formations {
+    padding: 60px 0;
+    background-color: #f8f9fa; /* Fond clair pour démarquer */
+}
+
+.intro-formation {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.intro-formation .titre-principal {
+    color: var(--color-primary-dark);
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+
+.introduction-text {
+    max-width: 900px;
+    margin: 0 auto;
+    font-size: 1.1em;
+    color: var(--color-text);
+}
+
+/* Conteneurs pour les blocs Phase 1, 2, 3 */
+.niveaux-list-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 50px; /* Espace entre les blocs de phase */
+}
+
+.niveau-card-detail {
+    display: flex;
+    align-items: stretch; 
+    gap: 40px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Inversion pour le Bloc 2 (Image à droite, Texte à gauche) */
+.niveau-card-detail.inverse {
+    flex-direction: row-reverse;
+}
+
+.niveau-image-wrapper {
+    flex: 2; 
+    overflow: hidden;
+    border-radius: 8px;
+    min-height: 350px; /* Hauteur minimale pour les images */
+}
+
+.image-niveau {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover; /* CLÉ: Assure que l'image remplisse sans laisser d'espace blanc */
+}
+
+.niveau-texte {
+    flex: 3; 
+    padding: 10px 0;
+}
+
+.titre-niveau {
+    color: var(--color-primary);
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+.sous-titre {
+    color: var(--color-primary-dark);
+    font-size: 1.3em;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.niveau-texte ul {
+    list-style: disc;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+.niveau-texte ul li {
+    margin-bottom: 8px;
+}
+
+/* Responsive pour les 3 phases */
+@media (max-width: 900px) {
+    .niveau-card-detail, .niveau-card-detail.inverse {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+    .niveau-image-wrapper {
+        order: 0; 
+        min-height: 250px;
+    }
+    .niveau-texte {
+        order: 1; 
+    }
+}
+
+
+/* ================================================= */
+/* STYLE SECTION OPTIONS MAJEURES (SECTION 2) */
+/* ================================================= */
+
+.section-majeures {
+    padding: 50px 0 80px 0;
+}
+
+.titre-majeures {
+    text-align: center;
+    color: var(--color-primary-dark);
+    font-size: 2.2em;
+    margin-bottom: 10px;
+}
+
+.intro-majeures {
+    text-align: center;
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.majeures-conteneur {
+    display: grid;
+    /* Crée une grille de 2x2 ou 4x1 sur mobile */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.majeure-carte {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    border-top: 5px solid var(--color-accent);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.majeure-carte:hover {
+    transform: translateY(-5px);
+}
+
+.majeure-titre {
+    color: var(--color-primary);
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+.majeure-carte p {
+    margin-bottom: 20px;
+    font-size: 0.95em;
+}
+
+.majeure-carte ul {
+    list-style: none;
+    padding: 0;
+}
+
+.majeure-carte ul li {
+    padding: 5px 0;
+    font-size: 0.9em;
+    color: #444;
+}
+
+.majeures-images-promo {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.majeure-image-wrapper {
+    flex: 1;
+    overflow: hidden;
+    border-radius: 8px;
+    min-height: 250px;
+}
+
+.image-promo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Responsive pour les majeures */
+@media (max-width: 768px) {
+    .majeures-conteneur {
+        grid-template-columns: 1fr;
+    }
+    .majeures-images-promo {
+        flex-direction: column;
+    }
+}
+
+/* ============================================================
+   PAGE ÉQUIPE : DESIGN INSTITUTIONNEL HAUT DE GAMME
+   ============================================================ */
+
+:root {
+    --bleu-efrei: #004a99;
+    --rouge-accent: #e63946;
+    --gris-fond: #f8faff;
+    --ombre-douce: 0 10px 30px rgba(0, 0, 0, 0.08);
+    --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.page-equipe .main-contenu {
+    background-color: var(--gris-fond);
+    padding-bottom: 80px;
+}
+
+/* 1. INTRODUCTION */
+.intro-page {
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #003366 0%, #004a99 100%);
+    color: white;
+    text-align: center;
+}
+
+.intro-page h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    letter-spacing: -1px;
+}
+
+/* 2. DIRECTION (Version Compacte et Haute) */
+.section-direction {
+    max-width: 900px; /* Taille diminuée pour un aspect plus élégant */
+    margin: -60px auto 60px; 
+    background: white;
+    display: flex;
+    align-items: stretch; 
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--ombre-douce);
+}
+
+.photo-directeur {
+    flex: 0 0 40%; /* On réduit un peu la part de la photo (40% au lieu de 45%) */
+    min-height: 550px; /* Hauteur importante pour le sérieux */
+}
+
+.photo-directeur img {
+    width: 100%;
+    height: 60%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+.infos-directeur {
+    flex: 1; 
+    padding: 40px; /* Padding ajusté pour la taille réduite */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+/* 3. ENSEIGNANTS PRIMORDIAUX (Format Vertical "Vidéo MP4") */
+.section-primordiaux {
+    max-width: 1200px;
+    margin: 0 auto 80px;
+    padding: 0 20px;
+}
+
+.titre-section {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.titre-section::after {
+    content: "";
+    width: 60px;
+    height: 4px;
+    background: var(--rouge-accent);
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.grille-primordiaux {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 colonnes pour les 5 profs */
+    gap: 20px;
+}
+
+.carte-prof-premium {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: var(--transition);
+}
+
+.carte-prof-premium:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.prof-media {
+    height: 200px;
+    overflow: hidden;
+    background: #222;
+}
+
+.prof-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.carte-prof-premium:hover .prof-media img {
+    transform: scale(1.1);
+}
+
+.prof-detail {
+    padding: 20px;
+    text-align: center;
+}
+
+.prof-detail h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.expertise {
+    color: var(--rouge-accent);
+    font-weight: 700;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.description-courte {
+    font-size: 0.85rem;
+    color: #666;
+    line-height: 1.4;
+}
+
+/* 4. INTERVENANTS (Liste simple) */
+.section-intervenants {
+    max-width: 1000px;
+    margin: 0 auto 60px;
+    background: #fff;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.liste-intervenants {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.item-intervenant {
+    padding: 15px;
+    background: var(--gris-fond);
+    border-left: 4px solid var(--bleu-efrei);
+    font-size: 0.95rem;
+}
+
+/* 5. BOUTON SAVOIR PLUS */
+.cta-efrei {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.btn-savoir-plus {
+    display: inline-block;
+    padding: 18px 35px;
+    background: var(--bleu-efrei);
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 50px;
+    transition: var(--transition);
+    border: 2px solid var(--bleu-efrei);
+}
+
+.btn-savoir-plus:hover {
+    background: transparent;
+    color: var(--bleu-efrei);
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+    .section-direction { flex-direction: column; }
+    .grille-primordiaux { grid-template-columns: repeat(2, 1fr); }
+    .liste-intervenants { grid-template-columns: 1fr; }
+}
+
+/* DESIGN SPÉCIFIQUE POUR MR HAMIDI */
+.section-coordinateur {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fdfdfd;
+    display: flex;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e0e6ed;
+}
+
+.container-hamidi {
+    display: flex;
+    width: 100%;
+}
+
+.infos-hamidi {
+    flex: 1;
+    padding: 40px;
+    border-right: 4px solid var(--bleu-efrei); /* Accent sur le côté texte */
+}
+
+.photo-hamidi {
+    flex: 0 0 35%;
+    min-height: 400px;
+}
+
+.photo-hamidi img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.label-coordination {
+    color: var(--bleu-efrei);
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.badge-responsabilite {
+    margin-top: 20px;
+    padding: 10px;
+    background: #eef2f7;
+    color: #004a99;
+    font-weight: bold;
+    font-size: 0.9rem;
+    text-align: center;
+    border-radius: 5px;
+}
+
+/* --- BOUTONS ACTIONS HEADER --- */
+.header-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-left: 20px; /* Espace après le menu */
+}
+
+.btn-action {
+    padding: 8px 18px;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+/* Bouton Candidater (Bleu Efrei) */
+.btn-candidat {
+    background-color: #004a99;
+    color: white;
+    border: 2px solid #004a99;
+}
+
+.btn-candidat:hover {
+    background-color: #003366;
+    border-color: #003366;
+    transform: translateY(-2px);
+}
+
+/* Bouton Se Connecter (Style contour bleu ou plus sobre) */
+.btn-login {
+    background-color: transparent;
+    color: #004a99;
+    border: 2px solid #004a99;
+}
+
+.btn-login:hover {
+    background-color: #004a99;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Ajustement du header pour tout aligner sur une ligne */
+.header-conteneur {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+}
+
+/* --- RESET & BASES --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+:root {
+    --primary-color: #004a99; /* Bleu Efrei */
+    --secondary-color: #00aaff;
+    --bg-light: #f4f7f6;
+    --text-dark: #333;
+    --white: #ffffff;
+    --shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* --- HEADER & NAVIGATION --- */
+.site-header {
+    background: var(--white);
+    padding: 1rem 0;
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-conteneur {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap: 10px;
+}
+
+.logo-img { height: 50px; }
+
+.site-titre {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.nav-principale ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-principale a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-principale a.active, .nav-principale a:hover {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.btn-action {
+    padding: 8px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.btn-candidat { background: var(--primary-color); color: white; }
+.btn-login { border: 1px solid var(--primary-color); color: var(--primary-color); }
+
+/* --- SECTION HERO & AUTEURS --- */
+.section-hero-groupe {
+    background: linear-gradient(rgba(0,74,153,0.9), rgba(0,74,153,0.9)), url('../media/images/bg-hero.jpg');
+    background-size: cover;
+    padding: 80px 20px;
+    text-align: center;
+    color: white;
+}
+
+.overlay-text h1 { font-size: 2.5rem; margin-bottom: 10px; }
+.tagline { font-size: 1.2rem; opacity: 0.9; margin-bottom: 40px; }
+
+.grille-auteurs-premium {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.carte-auteur-full {
+    background: var(--white);
+    color: var(--text-dark);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s;
+}
+
+.carte-auteur-full:hover { transform: translateY(-10px); }
+
+.avatar-cercle {
+    width: 60px;
+    height: 60px;
+    background: var(--secondary-color);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* --- SERVICES (JSON) --- */
+.section-services-json {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.titre-bloc { text-align: center; margin-bottom: 40px; }
+.titre-bloc h2 { color: var(--primary-color); font-size: 2rem; }
+
+.grille-services {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+/* --- FORMULAIRE --- */
+.section-formulaire-complet {
+    background: #e9ecef;
+    padding: 60px 20px;
+}
+
+.container-form {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    background: var(--white);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.form-sidebar {
+    background: var(--primary-color);
+    color: white;
+    padding: 40px;
+}
+
+.form-main { padding: 40px; }
+
+.form-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.btn-envoyer {
+    background: var(--secondary-color);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-envoyer:hover { background: var(--primary-color); }
+
+/* --- FOOTER --- */
+.footer {
+    background: #222;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+}
